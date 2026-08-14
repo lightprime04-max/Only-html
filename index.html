@@ -1,0 +1,329 @@
+ .hero-status{ gap:16px; }
+    .spec-row{ font-size:.78rem; }
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    *{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; scroll-behavior:auto !important; }
+  }
+</style>
+</head>
+<body>
+
+<svg style="display:none">
+  <defs>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M4 5h16a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2V7a2 2 0 012-2zM10 8.5v7l6-3.5z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 4l16 16M20 4L4 20"/></symbol>
+    <symbol id="i-discord" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 01-2 2H8l-5 4V6a2 2 0 012-2h14a2 2 0 012 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></g></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M6 8h12l-1 12H7z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M9 8V6a3 3 0 016 0v2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 6L9 17l-5-5"/></symbol>
+    <symbol id="i-shirt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M8 3l4 2 4-2 4 4-3 3v11H7V10L4 7z"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14c0-4.5 3.6-8 8-8s8 3.5 8 8"/><path d="M4 14h16"/><path d="M16 14c2 .2 4 1 4 2.5 0 1.8-2.5 2.5-4.5 2"/></g></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></symbol>
+    <symbol id="i-pad" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="15" cy="12" r="2"/></g></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8"/></symbol>
+  </defs>
+</svg>
+
+<div class="bg-grid"></div>
+
+<nav id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo"><span class="logo-mark"></span>BHUMIX<span class="core-word">&nbsp;CORE</span></a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#videos">Videos</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <a href="#" class="nav-cta"><svg class="icon"><use href="#i-video"/></svg><span>Subscribe</span></a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" type="button"><svg class="icon"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close-menu" id="closeMenuBtn" aria-label="Close menu" type="button"><svg class="icon"><use href="#i-close"/></svg></button>
+  <a href="#home">Home</a>
+  <a href="#videos">Videos</a>
+  <a href="#products">Products</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+  <a href="#" class="btn btn-primary"><svg class="icon"><use href="#i-video"/></svg>Subscribe</a>
+</div>
+
+<header class="hero" id="home">
+  <div class="hero-status">
+    <span><span class="dot"></span>STATUS <b>ONLINE</b></span>
+    <span><span class="dot"></span>CADENCE <b>WEEKLY</b></span>
+    <span><span class="dot"></span>FOCUS <b>AI · HARDWARE · BUILDS</b></span>
+  </div>
+
+  <div class="core-visual">
+    <div class="core-ring ring-1"><span class="core-node"></span></div>
+    <div class="core-ring ring-2"><span class="core-node n2"></span></div>
+    <div class="core-ring ring-3"></div>
+    <div class="core-center"></div>
+  </div>
+
+  <h1 class="hero-title">BHUMIX <span class="core-word">CORE</span></h1>
+  <p class="hero-sub">Hands-on reviews, builds, and breakdowns of the technology shaping tomorrow.</p>
+  <div class="hero-buttons">
+    <a href="#" class="btn btn-primary"><svg class="icon"><use href="#i-play"/></svg>Watch on YouTube</a>
+    <a href="#products" class="btn btn-secondary">Shop Gear<svg class="icon"><use href="#i-arrow"/></svg></a>
+  </div>
+
+  <a href="#stats" class="scroll-cue" aria-label="Scroll down"><svg class="icon"><use href="#i-chevron"/></svg></a>
+</header>
+
+<section class="stats-section" id="stats">
+  <div class="stat-card reveal"><span class="stat-number" data-target="250" data-suffix="K+">0</span><span class="stat-label">Subscribers</span></div>
+  <div class="stat-card reveal"><span class="stat-number" data-target="18" data-suffix="M+">0</span><span class="stat-label">Total Views</span></div>
+  <div class="stat-card reveal"><span class="stat-number" data-target="340" data-suffix="+">0</span><span class="stat-label">Videos</span></div>
+  <div class="stat-card reveal"><span class="stat-number" data-target="4" data-suffix="+">0</span><span class="stat-label">Years Active</span></div>
+</section>
+
+<section class="section" id="videos">
+  <div class="section-header reveal">
+    <span class="eyebrow"><span class="dot"></span>LATEST TRANSMISSIONS</span>
+    <h2 class="section-title">Signal From The Core</h2>
+    <p class="section-sub">Fresh breakdowns, builds, and reviews — straight from the lab.</p>
+  </div>
+  <div class="videos-grid">
+    <a href="#" class="video-card card-base reveal">
+      <div class="video-thumb"><span class="video-play"><svg class="icon"><use href="#i-play"/></svg></span></div>
+      <div class="video-info"><span class="video-tag">AI</span><h3>The Rise of Neural Interfaces</h3><span class="video-meta">14:22 · 412K views</span></div>
+    </a>
+    <a href="#" class="video-card card-base reveal">
+      <div class="video-thumb"><span class="video-play"><svg class="icon"><use href="#i-play"/></svg></span></div>
+      <div class="video-info"><span class="video-tag">Hardware</span><h3>Building My Ultimate AI Workstation</h3><span class="video-meta">21:05 · 298K views</span></div>
+    </a>
+    <a href="#" class="video-card card-base reveal">
+      <div class="video-thumb"><span class="video-play"><svg class="icon"><use href="#i-play"/></svg></span></div>
+      <div class="video-info"><span class="video-tag">Explainer</span><h3>Quantum Computing, Actually Explained</h3><span class="video-meta">11:47 · 560K views</span></div>
+    </a>
+    <a href="#" class="video-card card-base reveal">
+      <div class="video-thumb"><span class="video-play"><svg class="icon"><use href="#i-play"/></svg></span></div>
+      <div class="video-info"><span class="video-tag">Reviews</span><h3>10 Gadgets That Feel Illegal To Own</h3><span class="video-meta">16:33 · 890K views</span></div>
+    </a>
+    <a href="#" class="video-card card-base reveal">
+      <div class="video-thumb"><span class="video-play"><svg class="icon"><use href="#i-play"/></svg></span></div>
+      <div class="video-info"><span class="video-tag">Deep Dive</span><h3>Inside The Future Of Robotics</h3><span class="video-meta">19:10 · 274K views</span></div>
+    </a>
+    <a href="#" class="video-card card-base reveal">
+      <div class="video-thumb"><span class="video-play"><svg class="icon"><use href="#i-play"/></svg></span></div>
+      <div class="video-info"><span class="video-tag">Opinion</span><h3>Why Everyone's Wrong About AI Chips</h3><span class="video-meta">13:58 · 501K views</span></div>
+    </a>
+  </div>
+  <div class="section-cta reveal"><a href="#" class="btn btn-secondary">View All Videos<svg class="icon"><use href="#i-arrow"/></svg></a></div>
+</section>
+
+<section class="section" id="products">
+  <div class="section-header reveal">
+    <span class="eyebrow"><span class="dot"></span>THE SUPPLY DROP</span>
+    <h2 class="section-title">Gear From The Core</h2>
+    <p class="section-sub">Repping the channel, one drop at a time.</p>
+  </div>
+  <div class="products-grid">
+    <div class="product-card card-base reveal">
+      <div class="product-icon-wrap"><svg class="icon"><use href="#i-shirt"/></svg></div>
+      <h3>Core Hoodie</h3><p class="product-desc">Heavyweight embroidered hoodie built for late-night builds.</p>
+      <div class="product-footer"><span class="product-price">$54.99</span><button class="product-btn" type="button"><svg class="icon"><use href="#i-cart"/></svg>Add to Cart</button></div>
+    </div>
+    <div class="product-card card-base reveal">
+      <div class="product-icon-wrap"><svg class="icon"><use href="#i-cap"/></svg></div>
+      <h3>Snapback Cap</h3><p class="product-desc">Structured cap with a glow-thread Core logo.</p>
+      <div class="product-footer"><span class="product-price">$29.99</span><button class="product-btn" type="button"><svg class="icon"><use href="#i-cart"/></svg>Add to Cart</button></div>
+    </div>
+    <div class="product-card card-base reveal">
+      <div class="product-icon-wrap"><svg class="icon"><use href="#i-star"/></svg></div>
+      <h3>Sticker Pack</h3><p class="product-desc">12 holographic stickers for your laptop lid.</p>
+      <div class="product-footer"><span class="product-price">$9.99</span><button class="product-btn" type="button"><svg class="icon"><use href="#i-cart"/></svg>Add to Cart</button></div>
+    </div>
+    <div class="product-card card-base reveal">
+      <div class="product-icon-wrap"><svg class="icon"><use href="#i-pad"/></svg></div>
+      <h3>Neural Mousepad XL</h3><p class="product-desc">Extended desk mat with stitched edges.</p>
+      <div class="product-footer"><span class="product-price">$24.99</span><button class="product-btn" type="button"><svg class="icon"><use href="#i-cart"/></svg>Add to Cart</button></div>
+    </div>
+    <div class="product-card card-base reveal">
+      <div class="product-icon-wrap"><svg class="icon"><use href="#i-shirt"/></svg></div>
+      <h3>Glow Edition Tee</h3><p class="product-desc">Soft-touch tee with reactive print detailing.</p>
+      <div class="product-footer"><span class="product-price">$34.99</span><button class="product-btn" type="button"><svg class="icon"><use href="#i-cart"/></svg>Add to Cart</button></div>
+    </div>
+    <div class="product-card card-base reveal">
+      <div class="product-icon-wrap"><svg class="icon"><use href="#i-box"/></svg></div>
+      <h3>Creator Preset Pack</h3><p class="product-desc">Editing presets used in every Core video.</p>
+      <div class="product-footer"><span class="product-price">$19.99</span><button class="product-btn" type="button"><svg class="icon"><use href="#i-cart"/></svg>Add to Cart</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <span class="eyebrow"><span class="dot"></span>ORIGIN FILE</span>
+      <h2 class="section-title">Who's Behind The Core?</h2>
+      <p>Bhumix Core started as a late-night passion project — tearing down gadgets, testing builds, and asking too many questions about how things work. It's grown into a home for builders, tinkerers, and anyone curious about where technology is headed next.</p>
+      <p>Every video is made to cut through the hype and get straight to what actually matters.</p>
+      <ul class="about-features">
+        <li><svg class="icon"><use href="#i-check"/></svg>Weekly deep dives into emerging tech</li>
+        <li><svg class="icon"><use href="#i-check"/></svg>Honest, no-sponsor-fluff reviews</li>
+        <li><svg class="icon"><use href="#i-check"/></svg>Full build guides, start to finish</li>
+        <li><svg class="icon"><use href="#i-check"/></svg>A community that geeks out together</li>
+      </ul>
+    </div>
+    <div class="about-visual reveal">
+      <div class="spec-panel">
+        <div class="spec-panel-header"><span class="dot"></span>CHANNEL_SPEC</div>
+        <div class="spec-row"><span>STATUS</span><span class="spec-value">Active</span></div>
+        <div class="spec-row"><span>PLATFORM</span><span class="spec-value">YouTube</span></div>
+        <div class="spec-row"><span>FOCUS</span><span class="spec-value">AI · Hardware · Builds</span></div>
+        <div class="spec-row"><span>CADENCE</span><span class="spec-value">Weekly</span></div>
+        <div class="spec-row"><span>REACH</span><span class="spec-value">250K+ Subs</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter-section" id="contact">
+  <div class="reveal">
+    <span class="eyebrow"><span class="dot"></span>STAY IN RANGE</span>
+    <h2 class="section-title">Never Miss A Signal</h2>
+    <p class="section-sub">New transmissions, drops, and core updates — straight to your inbox. No spam, ever.</p>
+    <form class="newsletter-form" id="newsletterForm">
+      <input type="email" id="newsletterEmail" name="email" placeholder="you@example.com" aria-label="Email address" required>
+      <button type="submit" class="btn btn-primary">Subscribe</button>
+    </form>
+    <p class="contact-line"><svg class="icon"><use href="#i-mail"/></svg>Business inquiries — <a href="mailto:hello@bhumixcore.com">hello@bhumixcore.com</a></p>
+    <div class="social-row">
+      <a href="#" class="social-icon" aria-label="YouTube"><svg class="icon"><use href="#i-video"/></svg></a>
+      <a href="#" class="social-icon" aria-label="Instagram"><svg class="icon"><use href="#i-instagram"/></svg></a>
+      <a href="#" class="social-icon" aria-label="X (Twitter)"><svg class="icon"><use href="#i-x"/></svg></a>
+      <a href="#" class="social-icon" aria-label="Discord"><svg class="icon"><use href="#i-discord"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo"><span class="logo-mark"></span>BHUMIX<span class="core-word">&nbsp;CORE</span></a>
+        <p>Tech, decoded. New videos every week.</p>
+        <div class="social-row">
+          <a href="#" class="social-icon" aria-label="YouTube"><svg class="icon"><use href="#i-video"/></svg></a>
+          <a href="#" class="social-icon" aria-label="Instagram"><svg class="icon"><use href="#i-instagram"/></svg></a>
+          <a href="#" class="social-icon" aria-label="X (Twitter)"><svg class="icon"><use href="#i-x"/></svg></a>
+          <a href="#" class="social-icon" aria-label="Discord"><svg class="icon"><use href="#i-discord"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#home">Home</a>
+        <a href="#videos">Videos</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <a href="#">YouTube</a>
+        <a href="#">Instagram</a>
+        <a href="#">X (Twitter)</a>
+        <a href="#">Discord</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Bhumix Core. All rights reserved.</span>
+      <span>Built for the future.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Navbar scroll state
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 30);
+  });
+
+  // Mobile menu
+  const hamburgerBtn = document.getElementById('hamburgerBtn');
+  const closeMenuBtn = document.getElementById('closeMenuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburgerBtn.addEventListener('click', () => mobileMenu.classList.add('open'));
+  closeMenuBtn.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  mobileMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => mobileMenu.classList.remove('open'));
+  });
+
+  // Reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  // Stat counters
+  const statNumbers = document.querySelectorAll('.stat-number');
+  const statObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        const target = parseFloat(el.dataset.target);
+        const suffix = el.dataset.suffix || '';
+        const duration = 1500;
+        const start = performance.now();
+        function step(now) {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          el.textContent = Math.round(target * eased) + suffix;
+          if (progress < 1) requestAnimationFrame(step);
+          else el.textContent = target + suffix;
+        }
+        requestAnimationFrame(step);
+        statObserver.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+  statNumbers.forEach(el => statObserver.observe(el));
+
+  // Newsletter form (visual feedback only — connect to a real provider later)
+  const newsletterForm = document.getElementById('newsletterForm');
+  if (newsletterForm) {
+    newsletterForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const btn = newsletterForm.querySelector('button');
+      const original = btn.textContent;
+      btn.textContent = 'Subscribed';
+      btn.disabled = true;
+      setTimeout(() => { btn.textContent = original; btn.disabled = false; newsletterForm.reset(); }, 2200);
+    });
+  }
+
+  // Product buttons (visual feedback only — connect to a real cart later)
+  document.querySelectorAll('.product-btn').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const original = btn.innerHTML;
+      btn.classList.add('added');
+      btn.innerHTML = 'Added';
+      setTimeout(() => { btn.innerHTML = original; btn.classList.remove('added'); }, 1300);
+    });
+  });
+</script>
+
+</body>
+</html>
